@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>State of Aevy Reads — Weekly Reading List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>Aevy TV · Reading Ledger</a>
+    <nav class="act-nav" aria-label="Sections">
+      <a href="#overview">00 — Overview</a>
+      <a href="#dispatches">01 — Dispatches</a>
+      <a href="#index-ledger">02 — Source Index</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section id="overview" class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <h1>State of <em>Aevy</em> Reads</h1>
+        <aside class="hero-note">
+          <p>Articles and essays surfaced from Aevy TV creator comments, compiled into a searchable reading index with direct outbound links.</p>
+          <p class="hero-feedback">Any suggestion or feedback is welcome at <a href="mailto:security.parth.02@gmail.com">security.parth.02@gmail.com</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap kpi-strip" aria-label="Archive metrics">
+    <div class="kpi"><strong id="kpi-total">—</strong><span>Indexed articles</span></div>
+    <div class="kpi"><strong id="kpi-substack">—</strong><span>Substack links</span></div>
+    <div class="kpi"><strong id="kpi-scraped">—</strong><span>Last scraped by bot</span></div>
+    <div class="kpi"><strong id="kpi-latest">—</strong><span>Latest dispatch</span></div>
+  </section>
+
+  <section id="dispatches" class="wrap">
+    <div class="act-head">
+      <span class="act-num">01</span>
+      <h2 class="act-title">Field Dispatches</h2>
+      <span class="act-meta" id="act-meta">Filtered view</span>
+    </div>
+
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search title, publication, or URL" aria-label="Search title, publication, or URL">
+      <select id="domain" aria-label="Filter by domain">
+        <option value="">All domains</option>
+      </select>
+      <button id="sub" type="button" aria-pressed="false">Substack only</button>
+    </div>
+
+    <div class="status-bar">
+      <p id="count" aria-live="polite">Loading articles…</p>
+      <span id="reset-wrap"></span>
+    </div>
+
+    <div id="grid" class="dispatch-grid" hidden></div>
+  </section>
+
+  <section id="index-ledger" class="wrap ledger-section">
+    <div class="act-head">
+      <span class="act-num">02</span>
+      <h2 class="act-title">Source Index</h2>
+      <span class="act-meta">Compact ledger</span>
+    </div>
+    <table id="ledger-table" class="ledger-table" aria-label="All matching articles" hidden>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Article</th>
+          <th>Publication</th>
+          <th>Logged</th>
+        </tr>
+      </thead>
+      <tbody id="ledger-body"></tbody>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <span>Maintained by Parth Baldha</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
