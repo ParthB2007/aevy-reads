@@ -188,4 +188,20 @@ footer{
   .ledger-table thead{display:none}
   .ledger-table tr{display:grid;gap:.35rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
   .ledger-table td{border:0;padding:0}
+
+.hero-note .hero-feedback{
+  margin-top:.9rem;
+  font:.78rem/1.5 var(--mono);
+  color:var(--dim);
+}
+.hero-note .hero-feedback a,
+footer a{
+  color:var(--accent);
+  text-decoration:none;
+}
+.hero-note .hero-feedback a:hover,
+footer a:hover{
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
 }
