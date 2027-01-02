@@ -2,151 +2,331 @@
   {
     "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
     "title": "Life has seven secrets but I can only remember one at a time",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "OR: putting the me in lobotomy",
+    "image": "thumbs/076e31594d4c.webp",
+    "read_time": 18,
+    "author": "Adam Mastroianni",
+    "publication": "Experimental History",
+    "published": "2026-12-08"
   },
   {
     "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
     "title": "To flourish, you need the right theory of risk | Aeon Essays",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is",
+    "image": "thumbs/dc6aa8ee48a6.webp",
+    "read_time": 15,
+    "author": "Duncan Pritchard",
+    "publication": "Aeon",
+    "published": "2026-12-24"
   },
   {
     "url": "https://www.paulgraham.com/top.html",
-    "title": "Top.html",
-    "found": "2026-12-30"
+    "title": "The Top Idea in Your Mind",
+    "found": "2026-12-30",
+    "description": null,
+    "image": null,
+    "read_time": 5,
+    "author": null,
+    "publication": null,
+    "published": null
   },
   {
     "url": "https://johnsalvatier.org/blog/2017/reality-has-a-surprising-amount-of-detail",
     "title": "Reality has a surprising amount of detail",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": null,
+    "image": null,
+    "read_time": 11,
+    "author": null,
+    "publication": null,
+    "published": null
   },
   {
     "url": "https://novaonline.nvcc.edu/Canvas_template/ENG/ENG_275/fish_cheeks.pdf",
     "title": "Fish_cheeks.pdf",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": null,
+    "image": null,
+    "read_time": null,
+    "author": null,
+    "publication": null,
+    "published": null
   },
   {
     "url": "https://theisolationjournals.substack.com/p/dream-sorting",
     "title": "Dream Sorting",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Big, medium, and Lentil-sized plans & a prompt for conjuring it all",
+    "image": "thumbs/4e28da21b249.webp",
+    "read_time": 6,
+    "author": "Suleika Jaouad",
+    "publication": "The Isolation Journals with Suleika Jaouad",
+    "published": "2026-02-01"
   },
   {
     "url": "https://www.derekthompson.org/p/the-regret-economy",
-    "title": "The Regret Economy ",
-    "found": "2026-12-30"
+    "title": "The Regret Economy",
+    "found": "2026-12-30",
+    "description": "Something is rotten in the state of 21st century leisure",
+    "image": "thumbs/70fd0f2efbe6.webp",
+    "read_time": 14,
+    "author": "Derek Thompson",
+    "publication": "Derek Thompson",
+    "published": "2026-12-11"
   },
   {
     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
     "title": "Intellectual Debt After Generative AI | NOEMA",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "image": "thumbs/ba6e84b552ff.webp",
+    "read_time": 21,
+    "author": "James O'Sullivan",
+    "publication": "NOEMA",
+    "published": "2026-12-03"
   },
   {
     "url": "https://thehustle.co/the-man-who-won-the-lottery-14-times",
     "title": "The man who won the lottery 14 times",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "How a rogue Romanian economist escaped poverty, wrote an algorithm, and gamed more than a dozen lotteries around the world.",
+    "image": "thumbs/7ba20622380d.webp",
+    "read_time": 14,
+    "author": null,
+    "publication": null,
+    "published": "2024-10-01"
   },
   {
     "url": "https://www.gurwinder.blog/p/the-most-enlightening-words-youll",
     "title": "The Most Enlightening Words You'll Never Read",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "A lesson from the Library of Babel on surviving the Age of Slop",
+    "image": "thumbs/df3088e66d7c.webp",
+    "read_time": 41,
+    "author": "Gurwinder",
+    "publication": "The Prism",
+    "published": "2026-12-13"
   },
   {
     "url": "https://themicrophilosopher.com/p/how-to-read-philosophy",
     "title": "How To Read Philosophy",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Over 15,000 hours of experience reading philosophy condensed into a single article",
+    "image": "thumbs/552a8394cf20.webp",
+    "read_time": 25,
+    "author": "Paul Musso, PhD",
+    "publication": "The Micro-Philosopher",
+    "published": "2026-11-23"
   },
   {
     "url": "https://www.atlasobscura.com/articles/living-root-bridges-india",
-    "title": "Living root bridges india",
-    "found": "2026-12-30"
+    "title": "The Artisans Behind India's Living Root Bridges",
+    "found": "2026-12-30",
+    "description": "For half a century, Hally War has been growing a bridge across a local river—and between past and present.",
+    "image": "thumbs/27da3003a1ff.webp",
+    "read_time": 8,
+    "author": "Dania Rodrigues",
+    "publication": "Atlas Obscura",
+    "published": "2023-03-30"
   },
   {
     "url": "https://www.experimental-history.com/about",
     "title": "About - Experimental History",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "1) Find what's true and make it useful. 2) Publish every other Tuesday. 3) Photo cred: my dad. Click to read Experimental History, by Adam Mastroianni, a Substack publication with hundreds of thousands of subscribers.",
+    "image": "thumbs/121e2e91f5da.webp",
+    "read_time": null,
+    "author": "Adam Mastroianni",
+    "publication": null,
+    "published": null
   },
   {
     "url": "https://hannahritchie.substack.com/",
     "title": "By the Numbers | Hannah Ritchie | Substack",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Using data and research to understand what really makes a difference. Click to read By the Numbers, by Hannah Ritchie, a Substack publication with tens of thousands of subscribers.",
+    "image": "thumbs/37d2cb6bd043.webp",
+    "read_time": null,
+    "author": "Hannah Ritchie",
+    "publication": null,
+    "published": null
   },
   {
     "url": "https://www.oneusefulthing.org/about",
     "title": "About - One Useful Thing",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Trying to understand the implications of AI for work, education, and life. By Prof. Ethan Mollick. Click to read One Useful Thing, by Ethan Mollick, a Substack publication with hundreds of thousands of subscribers.",
+    "image": "thumbs/10098a1dce66.webp",
+    "read_time": null,
+    "author": "Ethan Mollick",
+    "publication": null,
+    "published": null
   },
   {
     "url": "https://www.worksinprogress.news/",
     "title": "The Works in Progress Newsletter | Substack",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "New and underrated ideas to improve the world. Visit our website: worksinprogress.co. Click to read The Works in Progress Newsletter, a Substack publication with tens of thousands of subscribers.",
+    "image": "thumbs/2d6e5d1c599e.webp",
+    "read_time": null,
+    "author": "Works in Progress",
+    "publication": null,
+    "published": null
   },
   {
     "url": "https://www.astralcodexten.com/",
     "title": "Astral Codex Ten | Scott Alexander | Substack",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "P(A|B) = [P(A)*P(B|A)]/P(B), all the rest is commentary. Click to read Astral Codex Ten, by Scott Alexander, a Substack publication.",
+    "image": "thumbs/e72a9827658d.webp",
+    "read_time": null,
+    "author": "Scott Alexander",
+    "publication": "Astral Codex Ten",
+    "published": "2026-12-31"
   },
   {
     "url": "https://anaelmuses.substack.com/p/looking-at-myself-looking-at-the",
     "title": "Looking at myself looking at the world",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "An essay on how beauty migrated from the world to the body and what that shift has cost us in attention, presence, and the way we live.",
+    "image": "thumbs/8e0f3c59b20e.webp",
+    "read_time": 9,
+    "author": "muses & makings",
+    "publication": "muses & makings",
+    "published": "2026-04-15"
   },
   {
     "url": "https://www.theintrinsicperspective.com/p/the-gossip-trap",
     "title": "The gossip trap",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "How civilization came to be and how social media is ending it",
+    "image": "thumbs/f6a5c2796846.webp",
+    "read_time": 44,
+    "author": "Erik Hoel",
+    "publication": "The Intrinsic Perspective",
+    "published": "2022-09-06"
   },
   {
     "url": "https://solar.lowtechmagazine.com/2015/10/how-to-build-a-low-tech-internet/",
     "title": "How to Build a Low-tech Internet",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "If we want the internet to keep working in circumstances where access to energy is more limited, we can learn important lessons from alternative network technologies.",
+    "image": "thumbs/5a8d66d29d57.webp",
+    "read_time": 29,
+    "author": "Kris De Decker",
+    "publication": "LOW←TECH MAGAZINE",
+    "published": "2015-10-26"
   },
   {
     "url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499",
     "title": "Why Robots Can Do a Backflip but Can’t Change a Diaper - Nautilus",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "A conversation with a roboticist working to give machines a sense of touch",
+    "image": "thumbs/d7ad8d271cf5.webp",
+    "read_time": 13,
+    "author": "Kristen French",
+    "publication": "Nautilus",
+    "published": "2026-12-09"
   },
   {
     "url": "https://aeon.co/essays/is-the-gun-the-basis-of-modern-anglo-civilisation",
     "title": "Is the gun the basis of modern Anglo civilisation? | Aeon Essays",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Eighteenth-century Indian arms were as sophisticated as European. Then came the British Empire to drive industry backwards",
+    "image": "thumbs/730fcafab24a.webp",
+    "read_time": 18,
+    "author": "Priya Satia",
+    "publication": "Aeon",
+    "published": "2018-02-14"
   },
   {
     "url": "https://ixcarus.substack.com/p/words-are-just-sound-waves-so-why",
     "title": "Words Are Just Sound Waves. So Why Do They Run Your Whole Life?",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Your brain has no single \"word center.\" It's a whole network reacting to a promise, an insult, or four words texted at 2am. Here's how it actually works, and how to change what you say to yourself.",
+    "image": "thumbs/a41dd297c756.webp",
+    "read_time": 13,
+    "author": "ixcarus",
+    "publication": "The Forbidden Files",
+    "published": "2026-09-18"
   },
   {
     "url": "https://insightsamuel.substack.com/p/how-to-have-more-original-thoughts",
     "title": "How to think originally.",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "And start creating work that feels like your own",
+    "image": "thumbs/9ec50daf5cf6.webp",
+    "read_time": 10,
+    "author": "Samuel William",
+    "publication": "Radical Clarity",
+    "published": "2026-11-04"
   },
   {
     "url": "https://omarnajjarine.substack.com/p/why-modern-life-feels-meaningless",
     "title": "Why modern life feels meaningless",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Burnout, alienation and the death of purpose",
+    "image": "thumbs/cc7946420eba.webp",
+    "read_time": 22,
+    "author": "Omar Najjarine",
+    "publication": "The Autodidact",
+    "published": "2024-11-18"
   },
   {
     "url": "https://www.asimov.press/p/blurry",
     "title": "Species Have Blurry Boundaries",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "A bacterium can acquire new genes without acquiring a new name, or acquire a new name without changing whatsoever.",
+    "image": "thumbs/9107ccc9d154.webp",
+    "read_time": 16,
+    "author": "Asimov Press",
+    "publication": "Asimov Press",
+    "published": "2026-10-12"
   },
   {
     "url": "https://yearlyblues.substack.com/p/dostoevsky-was-right",
     "title": "dostoevsky was right",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "on suffering, on love, on how deeply alone we are in our wanting to be understood",
+    "image": "thumbs/b7d400e2967b.webp",
+    "read_time": 15,
+    "author": "sentimental being",
+    "publication": "sentimental being",
+    "published": "2025-05-22"
   },
   {
     "url": "https://www.construction-physics.com/p/building-fast-and-slow-the-empire",
     "title": "Building Fast and Slow, Part 1: The Empire State Building and the World Trade Center",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "The Empire State Building was completed in 1931.",
+    "image": "thumbs/27b34cd118cf.webp",
+    "read_time": 18,
+    "author": "Brian Potter",
+    "publication": "Construction Physics",
+    "published": "2022-11-23"
   },
   {
     "url": "https://www.construction-physics.com/p/building-fast-and-slow-part-ii-the",
     "title": "Building Fast and Slow, Part II: The World Trade Center",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Part II in our series comparing the construction of two Tallest Building in the World projects — the Empire State Building and the World Trade Center.",
+    "image": "thumbs/b98cc286b618.webp",
+    "read_time": 9,
+    "author": "Brian Potter",
+    "publication": "Construction Physics",
+    "published": "2022-11-30"
   },
   {
     "url": "https://www.bitsaboutmoney.com/archive/anatomy-of-credit-card-rewards-programs/",
     "title": "Anatomy of a credit card rewards program",
-    "found": "2026-12-30"
+    "found": "2026-12-30",
+    "description": "Credit card rewards are mostly funded out of interchange, a fee paid by businesses to accept cards.",
+    "image": "thumbs/bfd2414a832a.webp",
+    "read_time": 19,
+    "author": "Patrick McKenzie (patio11)",
+    "publication": "Bits about Money",
+    "published": "2024-03-29"
   }
 ]

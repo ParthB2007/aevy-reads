@@ -1,0 +1,11 @@
+name = "aevy-reads-upvotes"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aevy-reads-votes"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+ALLOWED_ORIGINS = "https://reads.baldha-sec.me"

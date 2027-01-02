@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Paste deployed Cloudflare Worker URL (e.g. https://aevy-reads-upvotes.<subdomain>.workers.dev) into content -->
+<meta name="upvotes-api" content="">
 <title>State of Aevy Reads — Weekly Reading List</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,6 +41,7 @@
     <div class="kpi"><strong id="kpi-substack">—</strong><span>Substack links</span></div>
     <div class="kpi"><strong id="kpi-scraped">—</strong><span>Last scraped by bot</span></div>
     <div class="kpi"><strong id="kpi-latest">—</strong><span>Latest dispatch</span></div>
+    <div class="kpi"><strong id="kpi-read">—</strong><span>Your progress</span></div>
   </section>
 
   <section id="dispatches" class="wrap">
@@ -53,11 +56,23 @@
       <select id="domain" aria-label="Filter by domain">
         <option value="">All domains</option>
       </select>
+      <select id="read-filter" aria-label="Filter by read status">
+        <option value="">All articles</option>
+        <option value="unread">Unread</option>
+        <option value="read">Read</option>
+      </select>
+      <select id="sort" aria-label="Sort articles">
+        <option value="newest">Newest logged</option>
+        <option value="upvotes">Most upvoted</option>
+        <option value="oldest">Oldest logged</option>
+        <option value="title">Title A–Z</option>
+      </select>
       <button id="sub" type="button" aria-pressed="false">Substack only</button>
     </div>
 
     <div class="status-bar">
       <p id="count" aria-live="polite">Loading articles…</p>
+      <span id="votes-status" class="votes-status" aria-live="polite"></span>
       <span id="reset-wrap"></span>
     </div>
 
@@ -76,7 +91,9 @@
           <th>#</th>
           <th>Article</th>
           <th>Publication</th>
-          <th>Logged</th>
+          <th>Read</th>
+          <th>Dates</th>
+          <th>Actions</th>
         </tr>
       </thead>
       <tbody id="ledger-body"></tbody>
