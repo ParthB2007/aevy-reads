@@ -5,7 +5,7 @@ compatibility_date = "2025-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "aevy-reads-votes"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "7a1c1edc-1efe-448c-90f6-ac4ea6beb177"
 
 [vars]
 ALLOWED_ORIGINS = "https://reads.baldha-sec.me"
