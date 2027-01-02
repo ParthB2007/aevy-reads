@@ -58,8 +58,18 @@
       </div>
 
       <div class="controls">
-        <input id="q" type="search" placeholder="Search title, publication, or URL"
-          aria-label="Search title, publication, or URL">
+        <input id="q" type="search" placeholder="Search articles, authors, or publications"
+          aria-label="Search articles, authors, or publications">
+        <select id="sort" aria-label="Sort articles">
+          <option value="newest">Newest</option>
+          <option value="upvotes">Most upvoted</option>
+          <option value="oldest">Oldest</option>
+          <option value="title">Title A–Z</option>
+        </select>
+        <button id="filters-toggle" type="button" aria-expanded="false" aria-controls="filters-panel">Filters</button>
+      </div>
+
+      <div id="filters-panel" class="filters-panel" hidden>
         <select id="domain" aria-label="Filter by domain">
           <option value="">All domains</option>
         </select>
@@ -67,12 +77,6 @@
           <option value="">All articles</option>
           <option value="unread">Unread</option>
           <option value="read">Read</option>
-        </select>
-        <select id="sort" aria-label="Sort articles">
-          <option value="newest">Newest logged</option>
-          <option value="upvotes">Most upvoted</option>
-          <option value="oldest">Oldest logged</option>
-          <option value="title">Title A–Z</option>
         </select>
         <button id="sub" type="button" aria-pressed="false">Substack only</button>
       </div>
@@ -100,7 +104,6 @@
             <th>Publication</th>
             <th>Read</th>
             <th>Dates</th>
-            <th>Actions</th>
           </tr>
         </thead>
         <tbody id="ledger-body"></tbody>

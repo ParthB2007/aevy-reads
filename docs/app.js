@@ -311,7 +311,7 @@ function makeUpvoteButton(url, labelTitle, compact) {
   btn.append(icon, count);
   applyUpvoteState(btn, url, labelTitle, compact);
   btn.addEventListener('click', () => {
-    toggleUpvote(url, compact ? 'row-upvote' : 'card-upvote');
+    toggleUpvote(url, 'card-upvote');
   });
   return btn;
 }
@@ -332,9 +332,30 @@ function makeTickButton(url, labelTitle, compact) {
   }
   applyTickState(btn, url, labelTitle, compact);
   btn.addEventListener('click', () => {
-    toggleRead(url, compact ? 'row-tick' : 'card-tick');
+    toggleRead(url, 'card-tick');
   });
   return btn;
+}
+
+function updateFiltersToggleLabel() {
+  const toggle = $('filters-toggle');
+  if (!toggle) return;
+  const domain = $('domain')?.value || '';
+  const readFilter = $('read-filter')?.value || '';
+  const activeCount = (domain ? 1 : 0) + (readFilter ? 1 : 0) + (subOnly ? 1 : 0);
+  toggle.textContent = activeCount ? `Filters (${activeCount})` : 'Filters';
+  toggle.dataset.active = String(activeCount > 0);
+}
+
+function shortCardDate(a) {
+  const pub = a.published && a.published !== a.found ? a.published : null;
+  if (pub && a.found) {
+    if (isSameMonthYear(pub, a.found)) return dayMonth(pub);
+    return monthYear(pub);
+  }
+  if (a.published) return monthYear(a.published);
+  if (a.found) return dayMonth(a.found);
+  return '';
 }
 
 function syncArticleUi(url) {
@@ -343,13 +364,12 @@ function syncArticleUi(url) {
   const isRead = readSet.has(url);
   for (const item of refs.cards) {
     item.el.dataset.read = String(isRead);
-    applyUpvoteState(item.upvoteBtn, url, item.labelTitle, false);
-    applyTickState(item.tickBtn, url, item.labelTitle, false);
+    applyUpvoteState(item.upvoteBtn, url, item.labelTitle, true);
+    applyTickState(item.tickBtn, url, item.labelTitle, true);
   }
   for (const item of refs.rows) {
     item.el.dataset.read = String(isRead);
-    applyUpvoteState(item.upvoteBtn, url, item.labelTitle, true);
-    applyTickState(item.tickBtn, url, item.labelTitle, true);
+    if (item.readMark) item.readMark.hidden = !isRead;
   }
 }
 
@@ -358,13 +378,9 @@ function restoreFocus(url, focusSlot) {
   if (!refs || !focusSlot) return;
   const target = focusSlot === 'card-upvote'
     ? refs.cards[0]?.upvoteBtn
-    : focusSlot === 'row-upvote'
-      ? refs.rows[0]?.upvoteBtn
-      : focusSlot === 'card-tick'
-        ? refs.cards[0]?.tickBtn
-        : focusSlot === 'row-tick'
-          ? refs.rows[0]?.tickBtn
-          : null;
+    : focusSlot === 'card-tick'
+      ? refs.cards[0]?.tickBtn
+      : null;
   if (target) target.focus({ preventScroll: true });
 }
 
@@ -519,12 +535,14 @@ function render() {
   tbody.textContent = '';
   uiByUrl.clear();
 
+  updateFiltersToggleLabel();
+
   rows.forEach((a, idx) => {
     const h = host(a.url) || 'link';
     const pubLabel = a.publication || h;
-    const showAuthor = a.author && a.author.toLowerCase() !== pubLabel.toLowerCase();
     const num = String(idx + 1).padStart(2, '0');
     const dates = formatCardDates(a);
+    const shortDate = shortCardDate(a);
     const thumb = safeThumb(a.image);
     const labelTitle = a.title || a.url;
     const isRead = readSet.has(a.url);
@@ -532,16 +550,6 @@ function render() {
     const card = document.createElement('article');
     card.className = 'card';
     card.dataset.read = String(isRead);
-
-    const top = document.createElement('div');
-    top.className = 'card-top';
-    const indexEl = document.createElement('span');
-    indexEl.className = 'card-index';
-    indexEl.textContent = `NO. ${num}`;
-    const siteEl = document.createElement('span');
-    siteEl.textContent = pubLabel;
-    siteEl.title = h;
-    top.append(indexEl, siteEl);
 
     const mediaLink = document.createElement('a');
     mediaLink.className = 'card-media-link';
@@ -570,6 +578,17 @@ function render() {
 
     const body = document.createElement('div');
     body.className = 'card-body';
+
+    const eyebrowParts = [pubLabel];
+    if (Number.isFinite(a.read_time)) eyebrowParts.push(`${a.read_time} min`);
+    if (shortDate) eyebrowParts.push(shortDate);
+    const eyebrow = document.createElement('p');
+    eyebrow.className = 'card-eyebrow';
+    eyebrow.textContent = eyebrowParts.join(' · ');
+    const eyebrowTip = [a.author, dates.title].filter(Boolean).join(' — ');
+    if (eyebrowTip) eyebrow.title = eyebrowTip;
+    body.append(eyebrow);
+
     const title = document.createElement('h2');
     const titleLink = document.createElement('a');
     titleLink.className = 'card-title-link';
@@ -587,49 +606,22 @@ function render() {
       body.append(desc);
     }
 
-    if (showAuthor || Number.isFinite(a.read_time)) {
-      const meta = document.createElement('div');
-      meta.className = 'card-meta';
-      if (showAuthor) {
-        const authorEl = document.createElement('span');
-        authorEl.textContent = a.author;
-        meta.append(authorEl);
-      }
-      if (showAuthor && Number.isFinite(a.read_time)) {
-        const sep = document.createElement('span');
-        sep.setAttribute('aria-hidden', 'true');
-        sep.textContent = '·';
-        meta.append(sep);
-      }
-      if (Number.isFinite(a.read_time)) {
-        const readEl = document.createElement('span');
-        readEl.className = 'card-read';
-        readEl.textContent = `${a.read_time} min read`;
-        meta.append(readEl);
-      }
-      body.append(meta);
-    }
-
-    const actions = document.createElement('div');
-    actions.className = 'card-actions';
-    const cardUpvote = makeUpvoteButton(a.url, labelTitle, false);
-    const cardTick = makeTickButton(a.url, labelTitle, false);
-    actions.append(cardUpvote, cardTick);
-
     const foot = document.createElement('div');
     foot.className = 'card-foot';
-    const dateEl = document.createElement('span');
-    dateEl.textContent = dates.text;
-    if (dates.title) dateEl.title = dates.title;
+    const footActions = document.createElement('div');
+    footActions.className = 'card-foot-actions';
+    const cardUpvote = makeUpvoteButton(a.url, labelTitle, true);
+    const cardTick = makeTickButton(a.url, labelTitle, true);
+    footActions.append(cardUpvote, cardTick);
     const cta = document.createElement('a');
     cta.className = 'card-cta';
     cta.href = a.url;
     cta.target = '_blank';
     cta.rel = 'noopener noreferrer';
     cta.textContent = 'Read →';
-    foot.append(dateEl, cta);
+    foot.append(footActions, cta);
 
-    card.append(top, mediaLink, body, actions, foot);
+    card.append(mediaLink, body, foot);
     grid.append(card);
     registerUiRef(a.url, 'cards', {
       el: card,
@@ -645,18 +637,18 @@ function render() {
     tdNum.textContent = num;
 
     const tdTitle = document.createElement('td');
+    const readMark = document.createElement('span');
+    readMark.className = 'ledger-read-mark';
+    readMark.setAttribute('aria-hidden', 'true');
+    readMark.textContent = '✓';
+    readMark.hidden = !isRead;
     const link = document.createElement('a');
     link.href = a.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     link.textContent = labelTitle;
-    tdTitle.append(link);
-    if (showAuthor) {
-      const authorSub = document.createElement('span');
-      authorSub.className = 'ledger-author';
-      authorSub.textContent = a.author;
-      tdTitle.append(authorSub);
-    }
+    if (a.author) link.title = a.author;
+    tdTitle.append(readMark, link);
 
     const tdHost = document.createElement('td');
     tdHost.textContent = pubLabel;
@@ -676,18 +668,11 @@ function render() {
       tdDate.append(pubSub);
     }
 
-    const tdActions = document.createElement('td');
-    tdActions.className = 'ledger-actions';
-    const rowUpvote = makeUpvoteButton(a.url, labelTitle, true);
-    const rowTick = makeTickButton(a.url, labelTitle, true);
-    tdActions.append(rowUpvote, rowTick);
-
-    tr.append(tdNum, tdTitle, tdHost, tdRead, tdDate, tdActions);
+    tr.append(tdNum, tdTitle, tdHost, tdRead, tdDate);
     tbody.append(tr);
     registerUiRef(a.url, 'rows', {
       el: tr,
-      upvoteBtn: rowUpvote,
-      tickBtn: rowTick,
+      readMark,
       labelTitle,
     });
   });
@@ -742,6 +727,14 @@ $('sub').addEventListener('click', () => {
 
 if ($('read-filter')) $('read-filter').addEventListener('change', render);
 if ($('sort')) $('sort').addEventListener('change', render);
+if ($('filters-toggle') && $('filters-panel')) {
+  $('filters-toggle').addEventListener('click', () => {
+    const panel = $('filters-panel');
+    const willOpen = panel.hidden;
+    panel.hidden = !willOpen;
+    $('filters-toggle').setAttribute('aria-expanded', String(willOpen));
+  });
+}
 
 Promise.all([
   fetch('articles.json', { cache: 'no-store' }).then(r => {
